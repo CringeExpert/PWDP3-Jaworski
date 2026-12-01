@@ -8,7 +8,7 @@ std::set<int> perfect_powers(int n)
 {
     std::set<int> pp;
 
-    for (int i = 2; i*i <= n; i++) //i^2 to najmniejsza możliwa potęga, jeśli ona będzie większa niż n, to wszystko będzie
+    for (int i = 2; i*i <= n; i++) //i^2 to najmniejsza możliwa potęga, jeśli ona będzie większa niż n, to wszystko będzie - nie ma sensu iść po kolei
     {
         long long val = i*i; //long long aby przeciwdziałać przepełnieniu (zrozum)
 
