@@ -79876,5 +79876,5 @@ int main()
 # 34 "/home/szymon/Documents/Git/pwdp3/src_list6/task2.cpp" 3 4
                                               3.14159265358979323846
 # 34 "/home/szymon/Documents/Git/pwdp3/src_list6/task2.cpp"
-                                                  ,1000));
+                                                  ,100));
 }

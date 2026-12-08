@@ -90131,13 +90131,6 @@ long double special_sum(std::set<int>& perf_pow)
 
 int main()
 {
-    auto set = perfect_powers(10);
-    for (auto i : set)
-    {
-        std::println("{}",i);
-    }
-
-    std::println("{}",special_sum(set));
 
     for (int n = 10; n <= 10'000'000; n *= 10)
     {
