@@ -28,7 +28,8 @@
 						9,
 						10,
 						11,
-						12
+						12,
+						13
 					]
 				}
 			],
@@ -55,7 +56,8 @@
 						9,
 						10,
 						11,
-						12
+						12,
+						13
 					]
 				}
 			],
@@ -150,6 +152,13 @@
 					"id" : "task6_2::@6890427a1f51a3e7e1df",
 					"jsonFile" : "target-task6_2-Debug-5b1ebb1fd3e822399453.json",
 					"name" : "task6_2",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "task7_1::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-task7_1-Debug-b137ed92bed610762221.json",
+					"name" : "task7_1",
 					"projectIndex" : 0
 				}
 			]
