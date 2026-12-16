@@ -68948,7 +68948,7 @@ namespace std __attribute__ ((__visibility__ ("default")))
 
 
 # 5 "/home/szymon/Documents/Git/pwdp3/src_list7/task1.cpp"
-std::string wspak(const std::string& txt){
+std::string wspak(const std::string txt){
 
     if (txt.empty())
         return "";

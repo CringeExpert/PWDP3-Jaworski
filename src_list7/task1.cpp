@@ -2,7 +2,7 @@
 #include <string>
 #include <print>
 
-std::string wspak(const std::string& txt){
+std::string wspak(const std::string txt){
 
     if (txt.empty())
         return "";

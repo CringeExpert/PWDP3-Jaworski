@@ -29,7 +29,9 @@
 						10,
 						11,
 						12,
-						13
+						13,
+						14,
+						15
 					]
 				}
 			],
@@ -57,7 +59,9 @@
 						10,
 						11,
 						12,
-						13
+						13,
+						14,
+						15
 					]
 				}
 			],
@@ -159,6 +163,20 @@
 					"id" : "task7_1::@6890427a1f51a3e7e1df",
 					"jsonFile" : "target-task7_1-Debug-b137ed92bed610762221.json",
 					"name" : "task7_1",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "task7_2::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-task7_2-Debug-85c9adee0d8b4d7860e0.json",
+					"name" : "task7_2",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "task7_3::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-task7_3-Debug-e8c8b1c14d1f496ee014.json",
+					"name" : "task7_3",
 					"projectIndex" : 0
 				}
 			]

@@ -26,3 +26,5 @@ add_executable(task6_1 src_list6/task1.cpp)
 add_executable(task6_2 src_list6/task2.cpp)
 
 add_executable(task7_1 src_list7/task1.cpp)
+add_executable(task7_2 src_list7/task2.cpp)
+add_executable(task7_3 src_list7/task3.cpp)

@@ -6,10 +6,10 @@ double trapez(double (*f)(double), double a, double b, int N) //double (*f)(doub
 {
     double h = (b - a) / N; //h to zmienna oznaczająca co jaką odległość liczymy działanie (dokładność, w matlab -> linspace(a,b,h))
 
-    double sum = f(a) + f(b); //we wzorze w środku nawiasu pierwszy i ostatni wyraz nie są mnożone więc odrazu dodajemy do sumy
+    double sum = f(a) + f(b); //we wzorze w środku nawiasu pierwszy i ostatni wyraz nie są mnożone przez 2 więc odrazu dodajemy do sumy
 
     for (int k = 1; k < N; k++) 
-        sum += f(a + k * h); // -> f(<granica dolna>+1*<dokładność>), f(<granica dolna>+1*<dokładność>), ...
+        sum += f(a + k * h); // -> f(<granica dolna>+1*<dokładność>), f(<granica dolna>+2*<dokładność>), ...
 
     return (b - a)/ 2 * N * sum; //pomnożenie przez pierwszy wyraz iloczynu
 }
